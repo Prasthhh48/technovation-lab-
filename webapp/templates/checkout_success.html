@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Checkout Successful ✅</h2>
+
+<p>
+  Thanks for your purchase! Your order <b>#{{ order_id }}</b> has been confirmed.
+  Your items will be prepared and delivered to your doorway soon.
+</p>
+
+<h3>Order Summary</h3>
+
+<table border="1" cellpadding="6">
+  <tr>
+    <th>Item</th>
+    <th>Qty</th>
+    <th>Price</th>
+    <th>Subtotal</th>
+  </tr>
+  {% for it in items %}
+  <tr>
+    <td>{{ it.name }}</td>
+    <td>{{ it.qty }}</td>
+    <td>RM {{ "%.2f"|format(it.price) }}</td>
+    <td>RM {{ "%.2f"|format(it.subtotal) }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<p><b>Total Paid:</b> RM {{ "%.2f"|format(total) }}</p>
+
+<p>
+  <a href="/products">← Return to catalog</a>
+</p>
+{% endblock %}

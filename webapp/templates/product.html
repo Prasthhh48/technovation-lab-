@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ product.name }}</h2>
+<p><b>Price:</b> RM {{ "%.2f"|format(product.price) }}</p>
+<p><b>Stock:</b> {{ product.stock }}</p>
+<p><b>Description:</b> {{ product.description }}</p>
+
+<p><a href="/products">← Back to catalog</a></p>
+{% endblock %}

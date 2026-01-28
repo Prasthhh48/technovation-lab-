@@ -1,0 +1,74 @@
+{% extends "base_admin.html" %}
+{% block content %}
+
+{% if request.args.get("msg") %}
+  <p style="color: red;"><b>{{ request.args.get("msg") }}</b></p>
+{% endif %}
+
+<h2>Admin Dashboard</h2>
+
+<h3>Users</h3>
+<table border="1" cellpadding="6">
+  <tr><th>ID</th><th>Username</th><th>Email</th><th>Role</th><th>Action</th></tr>
+  {% for u in users %}
+  <tr>
+    <td>{{ u.id }}</td>
+    <td>{{ u.username }}</td>
+    <td>{{ u.email }}</td>
+    <td>{{ u.role }}</td>
+    <td>
+      {% if u.role != "admin" %}
+      <form method="POST" action="/admin/users/delete" style="display:inline;">
+        <input type="hidden" name="user_id" value="{{ u.id }}">
+        <button type="submit">Delete</button>
+      </form>
+      {% else %}
+        (protected)
+      {% endif %}
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h3>Products</h3>
+<table border="1" cellpadding="6">
+  <tr>
+    <th>ID</th><th>Name</th><th>Price</th><th>Stock</th><th>Action</th>
+  </tr>
+
+  {% for p in products %}
+  <tr>
+    <td>{{ p.id }}</td>
+    <td>{{ p.name }}</td>
+    <td>RM {{ "%.2f"|format(p.price) }}</td>
+    <td>{{ p.stock }}</td>
+    <td>
+      <a href="/admin/products/edit?id={{ p.id }}">Edit</a>
+
+      <form method="POST" action="/admin/products/delete" style="display:inline;">
+        <input type="hidden" name="product_id" value="{{ p.id }}">
+        <button type="submit">Delete</button>
+      </form>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h3>Add Product</h3>
+<form method="POST" action="/admin/products/add">
+  <label>Name:</label><br/>
+  <input name="name"><br/><br/>
+
+  <label>Description:</label><br/>
+  <input name="description"><br/><br/>
+
+  <label>Price:</label><br/>
+  <input name="price"><br/><br/>
+
+  <label>Stock:</label><br/>
+  <input name="stock"><br/><br/>
+
+  <button type="submit">Add Product</button>
+</form>
+
+{% endblock %}

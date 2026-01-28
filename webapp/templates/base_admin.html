@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>TechNovation Lab - Admin</title>
+</head>
+<body>
+  <h1>Admin Dashboard</h1>
+
+  <p>
+    {% if session.get("username") %}
+      Logged in as <b>{{ session.get("username") }}</b>
+    {% endif %}
+    | <a href="/logout">Logout</a>
+  </p>
+
+  <hr/>
+  {% block content %}{% endblock %}
+</body>
+</html>

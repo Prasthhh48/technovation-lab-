@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Product Catalog</h2>
+
+{% if q is defined and q %}
+  <p>Showing results for: {{ q  }}</p>
+{% endif %}
+
+<ul>
+  {% for p in products %}
+    <li style="margin-bottom:10px;">
+      <a href="/product?id={{ p.id }}">{{ p.name }}</a><br/>
+      <small style="color:#555;">{{ p.description }}</small><br/>
+      — RM {{ "%.2f"|format(p.price) }} (Stock: {{ p.stock }})
+      {% if session.get("user_email") %}
+        <form method="POST" action="/cart/add" style="display:inline; margin-left:10px;">
+          <input type="hidden" name="product_id" value="{{ p.id }}">
+          <input type="number" name="qty" value="1" min="1" style="width:60px;">
+          <button type="submit">Add to cart</button>
+        </form>
+      {% else %}
+        <span style="margin-left:10px; font-size:12px;">(Login to add to cart)</span>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,31 @@
+FROM ubuntu:22.04
+
+RUN apt-get update \
+ && apt-get install -y netcat-openbsd iputils-ping curl \
+ && rm -rf /var/lib/apt/lists/*
+
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y \
+    sudo \
+    net-tools \
+    iputils-ping \
+    curl \
+    nano \
+    && rm -rf /var/lib/apt/lists/*
+
+
+RUN useradd -m worker && echo "worker:worker123" | chpasswd
+
+
+RUN mkdir -p /opt/technovation && \
+    echo "DB_PASS=technovation123" > /opt/technovation/secret.env && \
+    chmod 600 /opt/technovation/secret.env
+
+
+
+RUN rm -f /etc/sudoers.d/worker
+
+USER worker
+CMD ["bash", "-lc", "sleep infinity"]

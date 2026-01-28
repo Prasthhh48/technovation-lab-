@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Your Cart</h2>
+
+{% if error %}
+  <p style="color:red;"><b>{{ error }}</b></p>
+{% endif %}
+
+{% if items|length == 0 %}
+  <p>Your cart is empty.</p>
+{% else %}
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>Product</th>
+      <th>Price</th>
+      <th>Qty</th>
+      <th>Subtotal</th>
+      <th>Action</th>
+    </tr>
+    {% for it in items %}
+      <tr>
+        <td>{{ it.name }}</td>
+        <td>RM {{ "%.2f"|format(it.price) }}</td>
+        <td>{{ it.quantity }}</td>
+        <td>RM {{ "%.2f"|format(it.subtotal) }}</td>
+        <td>
+          <form method="POST" action="/cart/remove">
+            <input type="hidden" name="product_id" value="{{ it.product_id }}">
+            <button type="submit">Remove</button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+  </table>
+
+  <p><b>Total:</b> RM {{ "%.2f"|format(total) }}</p>
+
+  <form method="POST" action="/checkout">
+    <button type="submit">Checkout</button>
+  </form>
+{% endif %}
+{% endblock %}

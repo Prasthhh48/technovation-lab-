@@ -1,0 +1,21 @@
+- Nikto v2.5.0
+---------------------------------------------------------------------------
++ Target IP:          127.0.0.1
++ Target Hostname:    localhost
++ Target Port:        8080
++ Start Time:         2026-01-20 12:37:48 (GMT8)
+---------------------------------------------------------------------------
++ Server: Werkzeug/3.1.5 Python/3.11.14
++ No CGI Directories found (use '-C all' to force check all possible dirs)
++ OPTIONS: Allowed HTTP Methods: OPTIONS, GET, HEAD .
++ 7849 requests: 0 error(s) and 1 item(s) reported on remote host
++ End Time:           2026-01-20 12:37:57 (GMT8) (9 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested
+
+
+      *********************************************************************
+      Portions of the server's headers (Python/3.11.14) are not in
+      the Nikto 2.5.0 database or are newer than the known string. Would you like
+      to submit this information (*no server specific data*) to CIRT.net
+      for a Nikto update (or you may email to sullo@cirt.net) (y/n)? 

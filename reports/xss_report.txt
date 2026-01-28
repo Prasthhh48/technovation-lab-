@@ -1,0 +1,27 @@
+TechNovation Lab - Reflected XSS PoC / Verification Report
+============================================================
+Target: http://localhost:8080
+Mode:   fixed
+Time:   2026-01-28 15:13:29
+
+Tested Endpoint: GET /search?q=
+Vulnerability: Reflected XSS (OWASP A07:2021)
+
+Payload: <img src=x onerror=alert('XSS')>
+Request URL: http://localhost:8080/search?q=%3Cimg%20src%3Dx%20onerror%3Dalert%28%27XSS%27%29%3E
+HTTP Status: 200
+
+Detection:
+  Raw payload reflected in HTML: False
+  Escaped payload present:       False
+
+Outcome: BLOCKED/LIKELY FIXED
+
+Impact (summary if vulnerable):
+  - Attacker can execute arbitrary JavaScript in the victim browser.
+  - Can steal cookies/session tokens and perform actions as the user.
+
+Remediation Notes (Phase 3):
+  - Remove unsafe template rendering (e.g., '| safe').
+  - Rely on output encoding / auto-escaping.
+  - Add security headers (CSP) where applicable.

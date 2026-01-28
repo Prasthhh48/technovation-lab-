@@ -1,0 +1,46 @@
+TechNovation Lab - Reconnaissance Summary
+============================================
+Target: http://localhost:8080
+Time:   2026-01-14 11:04:13
+
+Header Fingerprint (key fields):
+  Server: Werkzeug/3.1.5 Python/3.11.14
+  Content-Type: text/html; charset=utf-8
+
+Tech Guess:
+  Werkzeug (Python/Flask dev server)
+
+Checked Endpoints (status):
+  302  http://localhost:8080/
+  404  http://localhost:8080/robots.txt
+  404  http://localhost:8080/sitemap.xml
+  200  http://localhost:8080/login
+  302  http://localhost:8080/logout
+  200  http://localhost:8080/products
+  200  http://localhost:8080/product?id=1
+  200  http://localhost:8080/search?q=test
+  302  http://localhost:8080/cart
+  405  http://localhost:8080/checkout
+  403  http://localhost:8080/admin
+  404  http://localhost:8080/api
+  404  http://localhost:8080/api/login
+  404  http://localhost:8080/health
+  404  http://localhost:8080/status
+  404  http://localhost:8080/static/
+  404  http://localhost:8080/favicon.ico
+
+Light Brute-force (status):
+  403  http://localhost:8080/admin
+  404  http://localhost:8080/administrator
+  404  http://localhost:8080/dashboard
+  404  http://localhost:8080/manage
+  404  http://localhost:8080/api
+  404  http://localhost:8080/api/v1
+  404  http://localhost:8080/docs
+  404  http://localhost:8080/swagger
+  404  http://localhost:8080/openapi.json
+  404  http://localhost:8080/health
+  404  http://localhost:8080/status
+  404  http://localhost:8080/metrics
+  404  http://localhost:8080/debug
+  404  http://localhost:8080/error

@@ -1,0 +1,343 @@
+{
+  "target": "http://localhost:8080",
+  "timestamp": "2026-01-14 11:04:13",
+  "reachability": {
+    "url": "http://localhost:8080/",
+    "status": 302,
+    "reason": "FOUND",
+    "length": 205,
+    "server": "Werkzeug/3.1.5 Python/3.11.14",
+    "content_type": "text/html; charset=utf-8",
+    "redirected_to": "/products",
+    "elapsed_ms": 7
+  },
+  "headers": {
+    "Server": "Werkzeug/3.1.5 Python/3.11.14",
+    "Date": "Wed, 14 Jan 2026 03:04:13 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "1495",
+    "Vary": "Cookie",
+    "Connection": "close"
+  },
+  "tech_guess": [
+    "Werkzeug (Python/Flask dev server)"
+  ],
+  "known_endpoints": [
+    {
+      "url": "http://localhost:8080/",
+      "status": 302,
+      "reason": "FOUND",
+      "length": 205,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": "/products",
+      "elapsed_ms": 3
+    },
+    {
+      "url": "http://localhost:8080/robots.txt",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/sitemap.xml",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/login",
+      "status": 200,
+      "reason": "OK",
+      "length": 895,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/logout",
+      "status": 302,
+      "reason": "FOUND",
+      "length": 205,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": "/products",
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/products",
+      "status": 200,
+      "reason": "OK",
+      "length": 1495,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 9
+    },
+    {
+      "url": "http://localhost:8080/product?id=1",
+      "status": 200,
+      "reason": "OK",
+      "length": 714,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 10
+    },
+    {
+      "url": "http://localhost:8080/search?q=test",
+      "status": 200,
+      "reason": "OK",
+      "length": 588,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 8
+    },
+    {
+      "url": "http://localhost:8080/cart",
+      "status": 302,
+      "reason": "FOUND",
+      "length": 199,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": "/login",
+      "elapsed_ms": 2
+    },
+    {
+      "url": "http://localhost:8080/checkout",
+      "status": 405,
+      "reason": "METHOD NOT ALLOWED",
+      "length": 153,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/admin",
+      "status": 403,
+      "reason": "FORBIDDEN",
+      "length": 97,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 2
+    },
+    {
+      "url": "http://localhost:8080/api",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 2
+    },
+    {
+      "url": "http://localhost:8080/api/login",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/health",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 2
+    },
+    {
+      "url": "http://localhost:8080/status",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/static/",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 2
+    },
+    {
+      "url": "http://localhost:8080/favicon.ico",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    }
+  ],
+  "bruteforce_endpoints": [
+    {
+      "url": "http://localhost:8080/admin",
+      "status": 403,
+      "reason": "FORBIDDEN",
+      "length": 97,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 2
+    },
+    {
+      "url": "http://localhost:8080/administrator",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/dashboard",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/manage",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/api",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/api/v1",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/docs",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/swagger",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/openapi.json",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/health",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/status",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/metrics",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/debug",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    },
+    {
+      "url": "http://localhost:8080/error",
+      "status": 404,
+      "reason": "NOT FOUND",
+      "length": 207,
+      "server": "Werkzeug/3.1.5 Python/3.11.14",
+      "content_type": "text/html; charset=utf-8",
+      "redirected_to": null,
+      "elapsed_ms": 1
+    }
+  ],
+  "notes": [
+    "This recon tool is intentionally lightweight to keep scanning safe and controlled.",
+    "Because the target is localhost, OSINT/DNS/WHOIS are documented as simulated in the report."
+  ]
+}

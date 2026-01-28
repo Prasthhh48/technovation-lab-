@@ -1,0 +1,24 @@
+{% extends "base_admin.html" %}
+{% block content %}
+<h2>Edit Product</h2>
+
+<form method="POST" action="/admin/products/edit">
+  <input type="hidden" name="id" value="{{ p.id }}"/>
+
+  <label>Name</label><br/>
+  <input name="name" value="{{ p.name }}" style="width: 360px;"/><br/><br/>
+
+  <label>Description</label><br/>
+  <textarea name="description" rows="4" cols="60">{{ p.description }}</textarea><br/><br/>
+
+  <label>Price</label><br/>
+  <input name="price" value="{{ p.price }}"/><br/><br/>
+
+  <label>Stock</label><br/>
+  <input name="stock" value="{{ p.stock }}"/><br/><br/>
+
+  <button type="submit">Save Changes</button>
+</form>
+
+<p><a href="/admin">← Back to Admin</a></p>
+{% endblock %}

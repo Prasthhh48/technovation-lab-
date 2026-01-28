@@ -1,0 +1,61 @@
+services:
+  webapp:
+    build: ./webapp
+    container_name: technovation-webapp
+    ports:
+      - "8080:5000"
+    environment:
+      - FLASK_DEBUG=0
+      - DB_HOST=db
+      - DB_USER=technovation
+      - DB_PASS=technovation123
+      - DB_NAME=technovation_db
+      - SECRET_KEY=devsecret123
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASS=StrongRedisPass123
+    depends_on:
+      - db
+      - redis
+    networks:
+      - dmz_net
+      - app_net
+
+  db:
+    image: mysql:8.0
+    container_name: technovation-db
+    environment:
+      - MYSQL_ROOT_PASSWORD=rootpassword
+      - MYSQL_DATABASE=technovation_db
+      - MYSQL_USER=technovation
+      - MYSQL_PASSWORD=technovation123
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    networks:
+      - app_net
+
+  redis:
+    image: redis:7
+    container_name: technovation-redis
+    command: ["redis-server", "/usr/local/etc/redis/redis.conf"]
+    volumes:
+      - ./redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
+    networks:
+      - app_net
+
+  victim:
+    build: ./victim
+    container_name: technovation-victim
+    networks:
+      - victim_net
+
+volumes:
+  db_data:
+
+networks:
+  dmz_net:
+  app_net:
+    internal: true
+  victim_net:
+    internal: true
